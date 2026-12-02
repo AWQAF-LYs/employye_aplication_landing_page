@@ -78,7 +78,9 @@ html {
   position: relative;
   isolation: isolate;
   overflow: hidden;
+  height: 540px;
   min-height: 540px;
+  padding-block: 40px;
   color: #edf8fb;
   background-color: #052841;
   background-image: url("faq-background.jpg");
@@ -93,7 +95,12 @@ html {
 }
 
 .faq-list {
-  min-height: 358px;
+  height: 358px;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(98 210 226 / 45%) transparent;
 }
 
 .faq .section-kicker {
@@ -286,11 +293,12 @@ html {
   }
 
   .faq {
+    height: 680px;
     min-height: 680px;
   }
 
   .faq-list {
-    min-height: 420px;
+    height: 420px;
   }
 
   .faq-list details p {
